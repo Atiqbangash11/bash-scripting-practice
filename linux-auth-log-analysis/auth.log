@@ -1,0 +1,10 @@
+Nov 26 08:10:12 server sshd[1021]: Failed password for root from 192.168.1.10 port 5123 ssh2
+Nov 26 08:11:15 server sshd[1022]: Accepted password for atiq from 192.168.1.20 port 5124 ssh2
+Nov 26 08:12:30 server sshd[1023]: Failed password for admin from 10.0.0.5 port 5125 ssh2
+Nov 26 08:13:45 server sshd[1024]: Failed password for root from 192.168.1.10 port 5126 ssh2
+Nov 26 08:14:20 server sshd[1025]: Invalid user hacker from 172.16.0.9 port 5127
+Nov 26 08:15:10 server sshd[1026]: Failed password for test from 172.16.0.9 port 5128 ssh2
+Nov 26 08:16:25 server sshd[1027]: Accepted password for atiq from 192.168.1.20 port 5129 ssh2
+Nov 26 08:17:40 server sshd[1028]: Failed password for root from 192.168.1.10 port 5130 ssh2
+Nov 26 08:18:55 server sshd[1029]: Failed password for admin from 10.0.0.5 port 5131 ssh2
+Nov 26 08:19:30 server sshd[1030]: Invalid user unknown from 10.0.0.8 port 5132
